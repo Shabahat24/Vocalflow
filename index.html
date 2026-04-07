@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VocalFlow Windows</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 30px;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      text-align: center;
+    }
+
+    .balance-container {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+      gap: 16px;
+    }
+
+    .balance-card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #333;
+      width: 40%;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+
+    .balance-title {
+      font-size: 12px;
+      color: #888;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .balance-value {
+      font-size: 18px;
+      font-weight: bold;
+      color: #00ff88;
+    }
+
+    #status {
+      margin-top: 50px;
+      font-size: 18px;
+      padding: 15px;
+      border-radius: 8px;
+      background: #222;
+    }
+
+    .hint {
+      color: #777;
+      font-size: 13px;
+      margin-top: 20px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <h2>VocalFlow Windows</h2>
+
+  <div class="balance-container">
+    <div class="balance-card">
+      <div class="balance-title">Deepgram</div>
+      <div id="dg-balance" class="balance-value">Starting...</div>
+    </div>
+    <div class="balance-card">
+      <div class="balance-title">Grok (xAI)</div>
+      <div id="grok-balance" class="balance-value">Starting...</div>
+    </div>
+  </div>
+
+  <div id="status">Starting...</div>
+
+  <p class="hint">
+    Press the shortcut, speak clearly, and the corrected text will be copied to your clipboard automatically.
+  </p>
+
+  <script src="src/renderer.js"></script>
+</body>
+</html>
